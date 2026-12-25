@@ -40,21 +40,26 @@
 
       <div class="page-content page-shell">
         <section aria-labelledby="microcontrollers-title">
-          <header class="section-bar reveal"><h2 id="microcontrollers-title">Microcontrollers</h2><p>Embedded projects using ESP32, Arduino, and Raspberry Pi.</p></header>
+          <header class="section-bar reveal"><h2 id="microcontrollers-title">Embedded systems</h2><p>Projects using Linux, ESP32, Arduino, and Raspberry Pi.</p></header>
           <div class="microcontroller-grid">
             <article class="build-card microcontroller-card reveal">
               <div class="embedded-diagram" aria-hidden="true"><span class="diagram-node">ESP32</span><span class="diagram-connection"></span><span class="diagram-node">ThingSpeak</span></div>
-              <div class="build-copy"><p class="build-status">ESP32 · B.E. project</p><h3>Smart ambulance &amp; patient monitoring</h3><p>An ambulance traffic-management project that sent patient data to hospitals through ThingSpeak.</p></div>
+              <div class="build-copy"><p class="build-status">ESP32 · B.E. project</p><h3>Smart ambulance &amp; patient monitoring</h3><p>An ambulance traffic-management project that sent patient data to hospitals through ThingSpeak. The code online is a 2026 rebuild with simulated sensors.</p><a class="build-link" href="https://github.com/kshatipra/Smart_Way_For_Ambulance" target="_blank" rel="noopener noreferrer">View code</a></div>
+            </article>
+
+            <article class="build-card microcontroller-card reveal">
+              <div class="embedded-diagram diagram-blue" aria-hidden="true"><span class="diagram-node">Sensor service</span><span class="diagram-connection"></span><span class="diagram-node">Health manager</span></div>
+              <div class="build-copy"><p class="build-status">Linux · C++17</p><h3>MiniSDV</h3><p>A sensor service that sends data 100 times per second, and a manager that restarts it after a crash or hang.</p><a class="build-link" href="https://github.com/kshatipra/MiniSDV" target="_blank" rel="noopener noreferrer">View code</a></div>
             </article>
 
             <article class="build-card microcontroller-card reveal">
               <div class="embedded-diagram diagram-blue" aria-hidden="true"><span class="diagram-node">IMU</span><span class="diagram-connection"></span><span class="diagram-node">Linux</span></div>
-              <div class="build-copy"><p class="build-status">Raspberry Pi · C</p><h3>Real-time sensor driver</h3><p>An I²C IMU driver written as a C kernel module on PREEMPT_RT Linux.</p></div>
+              <div class="build-copy"><p class="build-status">Linux kernel · C</p><h3>Real-time sensor driver</h3><p>A kernel driver that reads a motion sensor 100 times per second and measures its own delays. Tested with a simulated sensor.</p><a class="build-link" href="https://github.com/kshatipra/rt-imu-driver" target="_blank" rel="noopener noreferrer">View code</a></div>
             </article>
 
             <article class="build-card microcontroller-card reveal">
               <div class="embedded-diagram diagram-blue" aria-hidden="true"><span class="diagram-node">C / C++</span><span class="diagram-connection"></span><span class="diagram-node">Arduino</span></div>
-              <div class="build-copy"><p class="build-status">Arduino · C/C++</p><h3>Robots</h3><p>Line-following, voice-controlled, and object-following robots, programmed in C/C++ and tested on hardware.</p></div>
+              <div class="build-copy"><p class="build-status">Arduino · C/C++</p><h3>Robots</h3><p>Line-following, voice-controlled, and object-following robots, programmed in C/C++ and tested on hardware.</p><a class="build-link" href="https://github.com/kshatipra/Simple_Robotics" target="_blank" rel="noopener noreferrer">View code</a></div>
             </article>
 
             <article class="build-card microcontroller-card reveal">
@@ -76,7 +81,7 @@
               <div class="project-copy">
                 <p class="card-label">Predictive maintenance</p>
                 <h3>Fleet reliability model and dashboard</h3>
-                <p>A Remaining Useful Life model and Streamlit dashboard for exploring predicted failure risk in NASA’s CMAPSS data.</p>
+                <p>A Remaining Useful Life model and Streamlit dashboard for exploring predicted failure risk in NASA’s CMAPSS data.</p><a class="build-link" href="https://github.com/kshatipra/engine-failure-prediction" target="_blank" rel="noopener noreferrer">View a newer, simpler version</a>
               </div>
             </article>
 
